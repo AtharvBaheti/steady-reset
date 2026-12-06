@@ -1,0 +1,12 @@
+{
+  "name": "Steady Reset — 7 Week Planner",
+  "short_name": "Steady Reset",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f5ee",
+  "theme_color": "#18352c",
+  "icons": [
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png"}
+  ]
+}
